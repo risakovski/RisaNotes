@@ -1,0 +1,12 @@
+## Interface: 120107
+## Title: Risa Notes
+## Notes: A small notebook in the style of the macro window. Type /risanotes.
+## Version: 1.0.0
+## SavedVariables: RisaNotesDB
+## OptionalDeps: ElvUI, EllesmereUI, EllesmereUIBlizzardSkin, Details
+
+Storage.lua
+State.lua
+Skins.lua
+UI.lua
+Core.lua
